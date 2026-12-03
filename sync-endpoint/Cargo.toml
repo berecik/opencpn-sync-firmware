@@ -7,7 +7,7 @@ edition.workspace = true
 license.workspace = true
 
 [dependencies]
-sync-proto = { git = "https://github.com/berecik/opencpn-sync-core", branch = "controls" }
+sync-proto = { git = "https://github.com/berecik/opencpn-sync-core", tag = "v0.9.0" }
 
 [dev-dependencies]
-sync-node = { git = "https://github.com/berecik/opencpn-sync-core", branch = "controls", default-features = false }
+sync-node = { git = "https://github.com/berecik/opencpn-sync-core", tag = "v0.9.0", default-features = false }
