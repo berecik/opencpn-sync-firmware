@@ -1,0 +1,13 @@
+# What a small device needs to take part in an OpenCPN Sync network through
+# an instrument bus: no_std, no heap, no assumptions about the hardware.
+[package]
+name = "sync-endpoint"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+sync-proto = { git = "https://github.com/berecik/opencpn-sync-core", tag = "v0.6.0" }
+
+[dev-dependencies]
+sync-node = { git = "https://github.com/berecik/opencpn-sync-core", tag = "v0.6.0", default-features = false }
