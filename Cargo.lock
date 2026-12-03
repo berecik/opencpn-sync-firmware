@@ -12,13 +12,13 @@ dependencies = [
 
 [[package]]
 name = "sync-node"
-version = "0.6.0"
-source = "git+https://github.com/berecik/opencpn-sync-core?tag=v0.6.0#ce8207544ac56a88f1b196c57fa6ca8e8de8c72f"
+version = "0.9.0"
+source = "git+https://github.com/berecik/opencpn-sync-core?tag=v0.9.0#fca82185b83f849f30c8a22637814d3c2ea1ea10"
 dependencies = [
  "sync-proto",
 ]
 
 [[package]]
 name = "sync-proto"
-version = "0.6.0"
-source = "git+https://github.com/berecik/opencpn-sync-core?tag=v0.6.0#ce8207544ac56a88f1b196c57fa6ca8e8de8c72f"
+version = "0.9.0"
+source = "git+https://github.com/berecik/opencpn-sync-core?tag=v0.9.0#fca82185b83f849f30c8a22637814d3c2ea1ea10"
